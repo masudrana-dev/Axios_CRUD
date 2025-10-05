@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Masud Rana",
+      "gmail": "masudrana@gmail.com"
+    },
+    {
+      "id": 2,
+      "name": "Aisha Karim",
+      "gmail": "aishakarim@gmail.com"
+    },
+    {
+      "id": 3,
+      "name": "Rafiul Hasan",
+      "gmail": "rafiulhasan@gmail.com"
+    },
+    {
+      "id": 4,
+      "name": "Nusrat Jahan",
+      "gmail": "nusratjahan@gmail.com"
+    },
+    {
+      "id": 5,
+      "name": "Tarek Ahmed",
+      "gmail": "tarek.ahmed@gmail.com"
+    },
+    {
+      "id": "de3c",
+      "name": "MD JAMAL ",
+      "email": "masud.cphd@gmail.com"
+    }
+  ]
+}
